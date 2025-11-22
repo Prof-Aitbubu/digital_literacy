@@ -1,0 +1,98 @@
+{% extends "base.html" %} {% block title %}Файлдар жана Папкалар менен Иштөө{%
+endblock %} {% block content %}
+
+<div class="lesson-container">
+  <link
+    rel="stylesheet"
+    href="{{ url_for('static', filename='basics/style.css') }}"
+  />
+
+  <h1>🗂️ Файлдар жана Папкалар менен Иштөө</h1>
+
+  <p>
+    Компьютерде маалыматтар файлдар түрүндө сакталат. Файл – бул документ,
+    сүрөт, видео же башка маалымат. Папка (папка же каталог) – бул файлдарды
+    сактоо жана иреттөөчү жай.
+  </p>
+  <p>
+    Бул сабакта сиз файлдарды жана папкаларды кантип ачуу, сактоо, көчүрүү жана
+    өчүрүү керектигин үйрөнөсүз.
+  </p>
+
+  <h2>📄 Практикалык Тапшырма (Worksheet)</h2>
+  <a
+    href="{{ url_for('static', filename='worksheets/files_folders.pdf') }}"
+    target="_blank"
+    >Worksheet (PDF) файлды жүктөп алуу</a
+  >
+
+  <h2>🎥 Видео Сабак</h2>
+  <iframe
+    width="560"
+    height="315"
+    src="https://www.youtube.com/embed/FgLT_WbUPm4"
+    title="YouTube видео ойноткучу"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen
+  ></iframe>
+
+  <h2>📌 Кеңештер:</h2>
+  <ul>
+    <li>Файлды ачуу үчүн – анын иконкасына эки жолу чыкылдатыңыз.</li>
+    <li>Папка түзүү үчүн – оң баскычты чыкылдатып, “Жаңы папка” тандаңыз.</li>
+    <li>
+      Файлды көчүрүү – оң баскычты чыкылдатып, “Көчүрүү” → башка папкага
+      “Кыстаруу”.
+    </li>
+    <li>Файлды өчүрүү үчүн – “Delete” баскычын колдонуңуз.</li>
+  </ul>
+
+  <h2>🧠 Тест (Quiz)</h2>
+  <form>
+    <p>1. Файл деген эмне?</p>
+    <input type="radio" name="q1" />Маалымат сактоочу документ<br />
+    <input type="radio" name="q1" />Компьютердин баскычы<br />
+    <input type="radio" name="q1" />Сайт<br />
+
+    <p>2. Папка эмне үчүн колдонулат?</p>
+    <input type="radio" name="q2" />Файлдарды иреттеп сактоо үчүн<br />
+    <input type="radio" name="q2" />Компьютерди өчүрүү үчүн<br />
+    <input type="radio" name="q2" />Интернетке кирүү үчүн<br />
+
+    <p>3. Файлды ачуу үчүн эмне кылуу керек?</p>
+    <input type="radio" name="q3" />Эки жолу чыкылдатуу<br />
+    <input type="radio" name="q3" />Enter басуу<br />
+    <input type="radio" name="q3" />Компьютерди өчүрүү<br />
+
+    <p>4. Жаңы папканы кантип түзөбүз?</p>
+    <input type="radio" name="q4" />Оң баскыч → “Жаңы папка”<br />
+    <input type="radio" name="q4" />Delete басуу менен<br />
+    <input type="radio" name="q4" />Мониторду өчүрүү менен<br />
+
+    <p>5. Файлды өчүрүү үчүн кайсы баскыч колдонулат?</p>
+    <input type="radio" name="q5" />Delete<br />
+    <input type="radio" name="q5" />Space<br />
+    <input type="radio" name="q5" />Shift<br />
+
+    <p>6. “Көчүрүү” жана “Кыстаруу” эмне үчүн керек?</p>
+    <input type="radio" name="q6" />Файлдарды бир жерден экинчи жерге көчүрүү
+    үчүн<br />
+    <input type="radio" name="q6" />Файлды өчүрүү үчүн<br />
+    <input type="radio" name="q6" />Компьютерди өчүрүү үчүн<br />
+
+    <p>7. Файл кайсы жабдыкта сакталат?</p>
+    <input type="radio" name="q7" />Катуу диск (Hard Disk)<br />
+    <input type="radio" name="q7" />Монитордо<br />
+    <input type="radio" name="q7" />Түз баскычта<br />
+
+    <br />
+    <button type="submit">Жөнөтүү</button>
+  </form>
+
+  <br />
+  <a href="{{ url_for('basic') }}">🔙 Темаларга кайтуу</a>
+</div>
+
+{% endblock %}

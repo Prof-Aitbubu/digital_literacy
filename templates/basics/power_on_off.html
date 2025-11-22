@@ -1,0 +1,128 @@
+{% extends "base.html" %} {% block title %}Компьютерди күйгүзүү жана өчүрүү{%
+endblock %} {% block content %}
+<div class="on_off">
+  <!-- Подключение стилей лучше делать в base.html в <head>, а не внутри контента -->
+
+  <h1>Компьютерди туура күйгүзүү жана өчүрүү</h1>
+  {% block extra_css %}
+  <link
+    rel="stylesheet"
+    href="{{ url_for('static', filename='basics/style.css') }}"
+  />
+  {% endblock %}
+
+  <h2>📄 Тапшырма кагазы</h2>
+  <a
+    href="{{ url_for('static', filename='worksheets/power_on_off.pdf') }}"
+    target="_blank"
+  >
+    Тапшырма кагазын жүктөп алуу (PDF)
+  </a>
+
+  <h2>🎥 Видеосабак</h2>
+  <iframe
+    width="560"
+    height="315"
+    src="https://www.youtube.com/embed/PR__eFQsnhg?si=jpvX43w0w8Jd7lbc"
+    title="YouTube video player"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen
+  ></iframe>
+
+  <h2>🧠 Чакан сынактан өтүңүз</h2>
+  <form>
+    <p>1. Компьютерди күйгүзүү үчүн кайсы баскычты басуу керек?</p>
+    <input type="radio" name="q1" />Баштапкы баскыч (Power button)<br />
+    <input type="radio" name="q1" />Клавиатурадагы Esc баскычы<br />
+    <input type="radio" name="q1" />Файлды сактоо баскычы<br />
+
+    <p>2. Компьютерди өчүрүү үчүн кандай жолду колдонуу коопсуз?</p>
+    <input type="radio" name="q2" />Баштоо менюсунда "Өчүрүү" баскычын
+    тандаңыз<br />
+    <input type="radio" name="q2" />Күч менен басып өчүрүү<br />
+    <input type="radio" name="q2" />Кубат кабелин алып салуу<br />
+
+    <p>3. Компьютерди узак убакытка колдонбогондо эмне кылуу керек?</p>
+    <input type="radio" name="q3" />Жөн гана крышканы жабуу (sleep режимине
+    өтүү)<br />
+    <input type="radio" name="q3" />Күч менен өчүрүү<br />
+    <input type="radio" name="q3" />Эч нерсе кылбоо<br />
+
+    <p>4. Күйгүзүү баскычы кайсы жерде жайгашкан?</p>
+    <input type="radio" name="q4" />Монитордо<br />
+    <input type="radio" name="q4" />Компьютердин корпусунда же клавиатурада<br />
+    <input type="radio" name="q4" />Принтерде<br />
+
+    <p>5. Компьютерди өчүрүү учурунда эмне кылуу керек?</p>
+    <input type="radio" name="q5" />Бардык программаларды жаап, файлдарды
+    сактоо<br />
+    <input type="radio" name="q5" />Флешканы чыгаруу<br />
+    <input type="radio" name="q5" />Кубат кабелин ажыратуу<br />
+
+    <p>
+      6. Компьютерди өчүрүү учурунда күч менен өчүрүүнүн кандай тобокелдиктери
+      бар?
+    </p>
+    <input type="radio" name="q6" />Маалыматтар жоголушу же бузулушу мүмкүн<br />
+    <input type="radio" name="q6" />Компьютер тез кубаттанып калат<br />
+    <input type="radio" name="q6" />Программалар жакшы иштейт<br />
+
+    <p>7. Компьютерди күйгүзгөндөн кийин эмне кылуу керек?</p>
+    <input type="radio" name="q7" />Колдонуучу атын жана сырсөздү киргизүү (эгер
+    керек болсо)<br />
+    <input type="radio" name="q7" />Антеннаны туташтыруу<br />
+    <input type="radio" name="q7" />Принтерди күйгүзүү<br />
+
+    <p>8. Капталдагы крышканы жабуу эмне болот?</p>
+    <input type="radio" name="q8" />Компьютер өчөт<br />
+    <input type="radio" name="q8" />Компьютер уктоо режимине өтөт (sleep)<br />
+    <input type="radio" name="q8" />Компьютер кайра башталат<br />
+
+    <p>9. Компьютерди өчүрүп, кийин кайра күйгүзүү эмне үчүн керек?</p>
+    <input type="radio" name="q9" />Жаңы программаларды орнотуу жана оңдоо
+    үчүн<br />
+    <input type="radio" name="q9" />Экрандын жарыгын өчүрүү үчүн<br />
+    <input type="radio" name="q9" />Батареяны сактоо үчүн<br />
+
+    <p>10. Компьютерди өчүрүү үчүн кайсы меню колдонулат?</p>
+    <input type="radio" name="q10" />Файл менюсу<br />
+    <input type="radio" name="q10" />Баштоо (Start) менюсу<br />
+    <input type="radio" name="q10" />Өңдөө менюсу<br />
+
+    <p>11. Компьютерди күйгүзүү учурунда кандай жарык же үн болушу мүмкүн?</p>
+    <input type="radio" name="q11" />Күйгүзүү баскычында жарык жана
+    вентилятордун үню болушу мүмкүн<br />
+    <input type="radio" name="q11" />Компьютерден үн чыкпайт<br />
+    <input type="radio" name="q11" />Принтер иштей баштайт<br />
+
+    <p>12. Компьютерди туура өчүрбөсө эмне болушу мүмкүн?</p>
+    <input type="radio" name="q12" />Маалыматтар бузулушу мүмкүн<br />
+    <input type="radio" name="q12" />Программалар ылдам иштейт<br />
+    <input type="radio" name="q12" />Компьютер өзүн-өзү оңдойт<br />
+
+    <p>13. Компьютерди өчүрүп жатканда эмне кылуу сунушталат?</p>
+    <input type="radio" name="q13" />Бардык файлдарды сактоо жана программаларды
+    жабуу<br />
+    <input type="radio" name="q13" />Компьютерди кубаттан ажыратуу<br />
+    <input type="radio" name="q13" />Экранды өчүрүү<br />
+
+    <p>14. Күйгүзүү баскычы канча убакытка басылышы мүмкүн?</p>
+    <input type="radio" name="q14" />1-2 секунд<br />
+    <input type="radio" name="q14" />10 мүнөт<br />
+    <input type="radio" name="q14" />30 секунд<br />
+
+    <p>15. Компьютердин күйгүзүү баскычын баспастан күйгүзүү мүмкүнбү?</p>
+    <input type="radio" name="q15" />Ооба, автоматтык күйгүзүү функциясы бар кээ
+    бир ноутбуктарда<br />
+    <input type="radio" name="q15" />Жок, дайыма баскычты басуу керек<br />
+    <input type="radio" name="q15" />Ооба, бирок гана тышкы монитор менен<br />
+
+    <br /><button type="submit">Жөнөтүү</button>
+  </form>
+
+  <br />
+  <a href="{{ url_for('basic') }}">Темаларга кайтуу</a>
+</div>
+{% endblock %}

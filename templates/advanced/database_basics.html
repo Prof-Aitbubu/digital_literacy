@@ -1,0 +1,44 @@
+{% extends "base.html" %} {% block title %}Маалымат базаларын колдонуу (SQL
+негиздери){% endblock %} {% block content %}
+<script src="https://cdn.tailwindcss.com"></script>
+
+<div class="max-w-4xl mx-auto p-6 bg-white rounded-lg shadow-lg mt-10">
+  <h1 class="text-3xl font-extrabold text-center mb-6 text-purple-700">
+    Маалымат базаларын колдонуу (SQL негиздери)
+  </h1>
+
+  <p class="mb-4 text-gray-700">
+    Бул бөлүмдө SQL тилинин негиздери жана маалымат базаларын башкаруу боюнча
+    көндүмдөр үйрөтүлөт. Маалымат базасы деген эмне жана анын структурасы менен
+    иштөө түшүндүрүлөт.
+  </p>
+
+  <h2 class="text-2xl font-semibold mt-6 mb-3 text-purple-600">Тема:</h2>
+  <ul class="list-disc list-inside space-y-2 text-gray-700">
+    <li>Маалымат базасы жана анын түрлөрү</li>
+    <li>SQL тилинин негизги буйруктары (SELECT, INSERT, UPDATE, DELETE)</li>
+    <li>Таблицаларды түзүү жана өзгөртүү</li>
+    <li>Маалыматтарды издөө жана фильтрлөө</li>
+    <li>Транзакциялар жана маалыматтын бүтүндүгүн сактоо</li>
+  </ul>
+
+  <h2 class="text-2xl font-semibold mt-6 mb-3 text-purple-600">
+    Практикалык тапшырмалар:
+  </h2>
+  <ol class="list-decimal list-inside space-y-2 text-gray-700">
+    <li>Жөнөкөй SQL суроо-талаптарын жазуу</li>
+    <li>Таблица түзүү жана маалыматтарды киргизүү</li>
+    <li>Маалыматтарды жаңылоо жана өчүрүү</li>
+    <li>Түрдүү шарттар менен маалыматтарды издөө</li>
+  </ol>
+
+  <div class="mt-8 text-center">
+    <a
+      href="{{ url_for('advanced_home') }}"
+      class="inline-block px-6 py-3 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 font-semibold"
+    >
+      🔙 Кайтуу Жогорку деңгээлге
+    </a>
+  </div>
+</div>
+{% endblock %}

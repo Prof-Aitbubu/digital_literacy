@@ -1,0 +1,84 @@
+{% extends "base.html" %} {% block title %}Башкы бет - Санариптик Сабаттуулук{%
+endblock %} {% block content %}
+<!-- Full-width wrapper -->
+<div class="w-full">
+  <!-- Add left/right margin as space from edges (~1.5cm = 56px ≈ 14) -->
+  <div class="mx-[3.5rem]">
+    <h1 class="text-3xl font-bold mb-8 text-indigo-700 text-center">
+      Санариптик сабаттуулук сабактарына кош келиңиз!
+    </h1>
+
+    <!-- Main Content -->
+    <div
+      class="flex flex-wrap gap-10 justify-center items-center"
+      id="content-container"
+    >
+      <!-- Left Column -->
+      <div
+        class="flex-1 min-w-[300px] space-y-6 text-lg leading-relaxed text-gray-800"
+      >
+        <div>
+          <p>
+            Санариптик сабаттуулук - бизге ар кандай маалымат технологияларын
+            күнүмдүк турмушта жана ар кыл кесиптерде туура пайдалануу жөндөмүн
+            үйрөтөт.
+          </p>
+        </div>
+
+        <div>
+          <p class="font-semibold text-indigo-700 text-xl mb-2">
+            Эмне үчүн санариптик сабаттуулук маанилүү?
+          </p>
+          <ul class="list-disc pl-6 space-y-1">
+            <li>
+              Онлайн банк кызматы, соода кылуу, тамак-ашка же таксиге буйрутма
+              берүү, кесиптештер, үй-бүлө жана досторуңуз менен байланышуу
+              сыяктуу жб. күнүмдүк иштерди тез аткарууга жардам берет.
+            </li>
+            <li>Кесиптик мүмкүнчүлүктөрдү кеңейтет;</li>
+            <li>
+              Интернеттеги коопсуздукту жана жеке маалыматтардын корголушун
+              үйрөтөт;
+            </li>
+            <li>Бекер билим алууга жардам берет;</li>
+          </ul>
+        </div>
+
+        <div>
+          <p>
+            Эгер сиз санариптик сабаттуулукту жаңыдан үйрөнүп баштаган болсоңуз
+            же санариптик көндүмдөрүңүздү өркүндөтүүнү кааласаңыз, бул веб-сайт
+            сизге жөнөкөй деңгээлден жогорку деңгээлге чейин үйрөтүп, бүгүнкү
+            санариптик дүйнөдө ийгиликке жетүүгө жардам берет.
+          </p>
+        </div>
+
+        <div>
+          <a
+            href="{{ url_for('basic') }}"
+            class="inline-block bg-indigo-600 text-white px-6 py-3 rounded shadow hover:bg-indigo-700 font-semibold transition"
+          >
+            🌟 Үйрөнүүнү баштаңыз
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Column (Video) -->
+      <div class="flex-1 min-w-[300px] flex justify-center items-center">
+        <div class="w-full h-64 md:h-[400px] rounded-lg shadow overflow-hidden">
+          <iframe
+            class="w-full h-full"
+            src="https://www.youtube.com/embed/rswaw_Pf5IE?si=q2rkFACQAAW0Dju-"
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- END margin -->
+</div>
+<!-- END full width -->
+{% endblock %}

@@ -1,0 +1,107 @@
+{% extends "base.html" %} {% block title %}Жумушчу стол менен таанышуу{%
+endblock %} {% block content %}
+<div class="lesson-container">
+  <link
+    rel="stylesheet"
+    href="{{ url_for('static', filename='basics/style.css') }}"
+  />
+  <h1>💻 Жумушчу стол менен таанышуу</h1>
+
+  <p>
+    Компьютер иштегенде биринчи көрө турган нерсе – бул
+    <strong>Жумушчу стол</strong> (Desktop). Ал жерде иконкалар, тапшырмалар
+    тилкеси жана баштоо менюсу (Start Menu) жайгашкан.
+  </p>
+
+  <p>
+    Бул сабакта сиз жумушчу столдун негизги бөлүктөрү менен таанышасыз:
+    иконкалар, Таскбар, жана Start менюсу. Бул элементтерди жакшы түшүнүү –
+    компьютерди натыйжалуу пайдалануунун негизги бөлүгү.
+  </p>
+
+  <h2>📄 Тапшырма кагазы</h2>
+  <a
+    href="{{ url_for('static', filename='worksheets/desktop_navigation.pdf') }}"
+    target="_blank"
+    class="download-link"
+  >
+    📥 PDF файлды жүктөп алуу
+  </a>
+
+  <h2>🎥 Видеосабак</h2>
+  <div class="video-container">
+    <iframe
+      width="560"
+      height="315"
+      src="https://www.youtube.com/embed/PZEOnxJXbTs?si=wjo11UVx-K1HwrmD"
+      title="YouTube video player"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen
+    ></iframe>
+  </div>
+
+  <h2>📌 Эске сактаңыз</h2>
+  <ul>
+    <li>
+      <strong>Жумушчу стол</strong> — файлдар жана программалар жайгашкан
+      негизги бет.
+    </li>
+    <li>
+      <strong>Иконкалар</strong> — программалардын, документтердин кыска
+      жолдору.
+    </li>
+    <li>
+      <strong>Start менюсу</strong> — бардык программаларга жетүү үчүн баштапкы
+      чекит.
+    </li>
+    <li>
+      <strong>Таскбар (Taskbar)</strong> — иштеп жаткан программаларды көрсөтөт,
+      экрандын төмөн жагында жайгашат.
+    </li>
+    <li>
+      <strong>Окнолор</strong> — колдонмолорду ачканда пайда болгон терезелер,
+      аларды чоңойтуп же кичирейтип болот.
+    </li>
+  </ul>
+
+  <h2>🧠 Чакан сынак</h2>
+  <form>
+    <p>1. Жумушчу стол деген эмне?</p>
+    <input type="radio" name="q1" />Программалар сакталган папка<br />
+    <input type="radio" name="q1" />Компьютер ишке киргенде биринчи ачылган
+    бет<br />
+    <input type="radio" name="q1" />Интернет баракчасы<br />
+
+    <p>2. "Start" (Баштоо) менюсу эмне үчүн колдонулат?</p>
+    <input type="radio" name="q2" />Компьютерди өчүрүү жана программаларды табуу
+    үчүн<br />
+    <input type="radio" name="q2" />Интернетке кирүү үчүн<br />
+    <input type="radio" name="q2" />Принтерди күйгүзүү үчүн<br />
+
+    <p>3. Иконкалар эмнени билдирет?</p>
+    <input type="radio" name="q3" />Программалардын жана файлдардын кыска
+    жолдору<br />
+    <input type="radio" name="q3" />Сүрөттөр гана<br />
+    <input type="radio" name="q3" />Файлдарды өчүрүүчү элементтер<br />
+
+    <p>4. "Таскбар" кайсы жерде жайгашкан?</p>
+    <input type="radio" name="q4" />Экрандын жогорку бурчунда<br />
+    <input type="radio" name="q4" />Экрандын төмөн жагында<br />
+    <input type="radio" name="q4" />Экрандын сол капталында<br />
+
+    <p>5. Окнону кантип чоңойтсо болот?</p>
+    <input type="radio" name="q5" />Чычкандын оң баскычы менен эки жолу басуу<br />
+    <input type="radio" name="q5" />Жогорку оң жактагы "Чоңойтуу" баскычын
+    басуу<br />
+    <input type="radio" name="q5" />Өчүрүү баскычын басуу<br />
+
+    <br />
+    <button type="submit">Жөнөтүү</button>
+  </form>
+
+  <br />
+  <a href="{{ url_for('basic') }}">⬅ Темаларга кайтуу</a>
+</div>
+{% endblock %}

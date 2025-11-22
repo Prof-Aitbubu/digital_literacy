@@ -1,0 +1,63 @@
+{% extends "base.html" %} {% block title %}Интернетке туташуу жана браузерди
+колдонуу{% endblock %} {% block content %}
+
+<div class="lesson-container">
+  <link
+    rel="stylesheet"
+    href="{{ url_for('static', filename='basics/style.css') }}"
+  />
+
+  <h1>🌐 Интернетке туташуу жана браузерди колдонуу</h1>
+
+  <p>
+    Интернет — бул дүйнөлүк тармактар системасы болуп, ал аркылуу маалымат
+    издеп, байланыш түзүп, билим алып жана көңүл ачуучу кызматтардан пайдаланса
+    болот.
+  </p>
+
+  <p>
+    Интернетке туташуу үчүн сиз Wi-Fi же мобилдик интернетти колдонсоңуз болот.
+    Компьютерде браузер аркылуу интернет сайттарын ача аласыз.
+  </p>
+
+  <h2>📌 Кеңештер:</h2>
+  <ul>
+    <li>Wi-Fi тармагына туташуу үчүн сыр сөздү туура киргизиңиз.</li>
+    <li>Браузер катары Google Chrome, Firefox, Safari, Edge колдонсо болот.</li>
+    <li>Маалымат издөө үчүн издөө системаларын (Google, Bing) колдонуңуз.</li>
+    <li>
+      Таш боор же белгисиз сайттарга кирбеңиз — коопсуздук үчүн сак болуңуз.
+    </li>
+  </ul>
+
+  <h2>🧠 Тест (Quiz)</h2>
+  <form>
+    <p>1. Интернетке кантип туташса болот?</p>
+    <input type="radio" name="q1" />Wi-Fi же мобилдик интернет аркылуу<br />
+    <input type="radio" name="q1" />Телевизор аркылуу<br />
+    <input type="radio" name="q1" />Баскычтоп аркылуу<br />
+
+    <p>2. Браузер деген эмне?</p>
+    <input type="radio" name="q2" />Интернет сайттарын ачуучу программа<br />
+    <input type="radio" name="q2" />Маалымат сактоочу түзүлүш<br />
+    <input type="radio" name="q2" />Компьютердин бир бөлүгү<br />
+
+    <p>3. Кайсысы интернет браузер болуп эсептелет?</p>
+    <input type="radio" name="q3" />Google Chrome, Firefox<br />
+    <input type="radio" name="q3" />Paint, Excel<br />
+    <input type="radio" name="q3" />USB, Bluetooth<br />
+
+    <p>4. Коопсуз интернет колдонуу үчүн эмне кылуу керек?</p>
+    <input type="radio" name="q4" />Белгисиз сайттардан алыс болуу<br />
+    <input type="radio" name="q4" />Бардык сайттарды ачуу<br />
+    <input type="radio" name="q4" />Сыр сөздү эч кимге бербөө<br />
+
+    <br />
+    <button type="submit">Жөнөтүү</button>
+  </form>
+
+  <br />
+  <a href="{{ url_for('basic') }}">🔙 Темаларга кайтуу</a>
+</div>
+
+{% endblock %}

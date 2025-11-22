@@ -1,0 +1,93 @@
+{% extends "base.html" %} {% block title %}Интернетти Коопсуз Колдонуу{%
+endblock %} {% block content %}
+<div class="safety">
+  {% block extra_css %}
+  <link
+    rel="stylesheet"
+    href="{{ url_for('static', filename='basics/style.css') }}"
+  />
+  {% endblock %}
+
+  <h1>Интернетти Коопсуз Колдонуу</h1>
+
+  <p>
+    Интернетти пайдаланып жатканда өзүңүздү жана жеке маалыматтарыңызды коргоо
+    абдан маанилүү. Төмөнкү көрсөтмөлөрдү окуп, практикада колдонууну үйрөнүңүз.
+  </p>
+
+  <h2>📄 Жумуш барагы</h2>
+  <p>
+    Бул PDF документте интернет коопсуздугу боюнча негизги эрежелер жана
+    кеңештер камтылган. Окуп чыгып, үйдө же мектепте колдонууга ылайыктуу.
+  </p>
+  <a
+    href="{{ url_for('static', filename='worksheets/internetsafety.pdf') }}"
+    target="_blank"
+  >
+    Жумуш барагын жүктөп алуу (PDF)
+  </a>
+
+  <h2>🎥 Видео Сабак</h2>
+  <p>
+    Төмөнкү видео аркылуу интернетте коопсуз жүрүүнүн негизги эрежелерин
+    визуалдык түрдө үйрөнө аласыз. Видео 5 мүнөттүк, аны кайра-кайра көрүп
+    түшүнүүгө жардам берет.
+  </p>
+  <iframe
+    width="560"
+    height="315"
+    src="https://www.youtube.com/embed/Rp5vd34d-z4?si=Nsfv6BtRmWfHW_oA"
+    title="YouTube видео ойноткучу"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen
+  ></iframe>
+
+  <h2>🧠 Тест</h2>
+  <form>
+    <p>1. Эгер шектүү электрондук кат келсе эмне кылуу керек?</p>
+    <input type="radio" name="q1" id="q1a1" />
+    <label for="q1a1">Бардык шилтемелерди ачуу</label><br />
+    <input type="radio" name="q1" id="q1a2" />
+    <label for="q1a2">Билдирүү же өчүрүү</label><br />
+    <input type="radio" name="q1" id="q1a3" />
+    <label for="q1a3">Досторго өткөрүп берүү</label><br />
+
+    <p>2. Күчтүү сырсөз деген эмне?</p>
+    <input type="radio" name="q2" id="q2a1" />
+    <label for="q2a1">123456</label><br />
+    <input type="radio" name="q2" id="q2a2" />
+    <label for="q2a2">Сиздин атыңыз</label><br />
+    <input type="radio" name="q2" id="q2a3" />
+    <label for="q2a3"
+      >Ар кандай тамгалар, сандар жана символдордун аралашмасы</label
+    ><br />
+
+    <p>3. Коопсуздук үчүн эмне кылуу керек?</p>
+    <input type="radio" name="q3" id="q3a1" />
+    <label for="q3a1">Паролдорду бөлүшүү</label><br />
+    <input type="radio" name="q3" id="q3a2" />
+    <label for="q3a2">Туура эмес сайттарга кирүүнү токтотуу</label><br />
+    <input type="radio" name="q3" id="q3a3" />
+    <label for="q3a3">Белгилүү болбогон адамдардан келген файлдарды ачуу</label
+    ><br />
+
+    <br /><button type="submit">Жөнөтүү</button>
+  </form>
+
+  <h2>🛡️ Интернетти Коопсуз Колдонуу боюнча Кененирээк Кеңештер</h2>
+  <ul>
+    <li>Күчтүү жана уникалдуу сырсөздөрдү колдонуңуз.</li>
+    <li>Эки фактордуу аутентификацияны иштетип коюңуз.</li>
+    <li>Шектүү сайттарга жана шилтемелерге кирбеңиз.</li>
+    <li>
+      Жеке маалыматтарыңызды (жөнүндө сүрөт, дарек, телефон) ачык жерде
+      бөлүшпөңүз.
+    </li>
+    <li>Антивирус программаларын дайыма жаңыртып туруңуз.</li>
+  </ul>
+
+  <a href="{{ url_for('basic') }}">Темаларга кайтуу</a>
+</div>
+{% endblock %}

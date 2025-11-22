@@ -1,0 +1,45 @@
+{% extends "base.html" %} {% block title %}Чычкан жана баскычтоп менен иштөө{%
+endblock %} {% block content %}
+<div class="mouse_keyboard">
+  <link
+    rel="stylesheet"
+    href="{{ url_for('static', filename='basics/style.css') }}"
+  />
+  <h1>Чычкан жана клавиатура менен иштөө</h1>
+
+  <h2>📄 Тапшырма кагазы</h2>
+  <a
+    href="{{ url_for('static', filename='worksheets/mouse_keyboard.pdf') }}"
+    target="_blank"
+    >Тапшырма кагазын жүктөп алуу (PDF)</a
+  >
+
+  <h2>🎥 Видеосабак</h2>
+  <iframe
+    width="560"
+    height="315"
+    src="https://www.youtube.com/embed/Rp5vd34d-z4?si=Nsfv6BtRmWfHW_oA"
+    title="YouTube video player"
+    frameborder="0"
+    allowfullscreen
+  ></iframe>
+
+  <h2>🧠 Чакан сынактан өтүңүз</h2>
+  <form>
+    <p>1. Чычкандын сол баскычы негизинен эмнеге колдонулат?</p>
+    <input type="radio" name="q1" />Оң баскыч<br />
+    <input type="radio" name="q1" />Сол баскыч<br />
+    <input type="radio" name="q1" />Айлантуу (скроллдоо)<br />
+
+    <p>2. Баш тамгаларды терүү үчүн кайсы баскыч колдонулат?</p>
+    <input type="radio" name="q2" />Alt<br />
+    <input type="radio" name="q2" />Shift<br />
+    <input type="radio" name="q2" />Ctrl<br />
+
+    <br /><button type="submit">Жөнөтүү</button>
+  </form>
+
+  <br />
+  <a href="{{ url_for('basic') }}">Темаларга кайтуу</a>
+</div>
+{% endblock %}

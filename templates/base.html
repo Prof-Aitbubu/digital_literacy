@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ky">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{% block title %}Санариптик Сабаттуулук{% endblock %}</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- ✅ Custom color config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#2c3e50",
+            },
+          },
+        },
+      };
+    </script>
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+
+  <body class="bg-gray-50 text-gray-800 font-sans">
+    <!-- Header -->
+    <header class="bg-primary text-white shadow-md">
+      <div
+        class="max-w-7xl mx-auto px-7 py-2 flex flex-nowrap items-center justify-between gap-6 overflow-x-auto"
+      >
+        <!-- Logo -->
+        <div class="h-20 w-30 flex-shrink-0 shadow">
+          <img
+            src="{{ url_for('static', filename='imgs/logo1.PNG') }}"
+            alt="Санариптик Сабаттуулук Логотиби"
+            class="object-contain w-full h-full"
+            decoding="async"
+          />
+        </div>
+
+        <!-- Navigation -->
+        <nav
+          class="flex gap-10 text-sm md:text-base flex-shrink-0 whitespace-nowrap"
+          style="min-width: 40rem"
+          <!--
+          Adjust
+          as
+          needed
+          --
+        >
+          <a href="{{ url_for('home') }}" class="hover:underline"
+            >Башкы бет 🏠</a
+          >
+          <a href="{{ url_for('basic') }}" class="hover:underline"
+            >Башталгыч деңгээл</a
+          >
+          <a href="{{ url_for('intermediate') }}" class="hover:underline"
+            >Улантуучу деңгээл</a
+          >
+          <a href="{{ url_for('advanced') }}" class="hover:underline"
+            >Жогорку деңгээл</a
+          >
+        </nav>
+
+        <!-- Right: Search + Auth -->
+        <div class="flex items-center gap-4 flex-shrink-0">
+          <!-- Search -->
+          <form action="{{ url_for('search') }}" method="get" class="flex">
+            <input
+              type="text"
+              name="q"
+              placeholder="🔍 Издөө..."
+              class="rounded-l-md px-4 py-2 w-48 border-t border-l border-b border-gray-300 focus:outline-none text-gray-800"
+            />
+            <button
+              type="submit"
+              class="bg-primary hover:bg-gray-800 px-4 py-2 rounded-r-md text-white font-medium"
+            >
+              Издөө
+            </button>
+          </form>
+
+          <!-- Auth Links -->
+          <div class="flex gap-3 text-sm whitespace-nowrap">
+            <a href="{{ url_for('login') }}" class="hover:underline">Кирүү</a>
+            <a href="{{ url_for('register') }}" class="hover:underline"
+              >Катталуу</a
+            >
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-full mx-auto px-2 py-4 min-h-[40vh]">
+      {% block content %}{% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-6">
+      <div class="max-w-6xl mx-auto text-center space-y-3 text-sm">
+        {% block footer %}
+        <p class="font-semibold">📢 Социалдык тармактар:</p>
+        <div class="space-x-3">
+          <a
+            href="https://www.youtube.com/@yourchannel"
+            target="_blank"
+            class="hover:underline"
+          >
+            YouTube
+          </a>
+          |
+          <a
+            href="https://www.instagram.com/yourprofile"
+            target="_blank"
+            class="hover:underline"
+          >
+            Instagram
+          </a>
+          |
+          <a href="{{ url_for('biography') }}" class="hover:underline">
+            Автор жөнүндө
+          </a>
+        </div>
+        <p class="text-gray-300">
+          © 2025 Санариптик Сабаттуулук. Бардык укуктар корголгон.
+        </p>
+        {% endblock %}
+      </div>
+    </footer>
+  </body>
+</html>

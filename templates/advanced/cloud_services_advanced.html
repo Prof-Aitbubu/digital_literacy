@@ -1,0 +1,43 @@
+{% extends "base.html" %} {% block title %}Булут кызматтарынын терең колдонулушу
+(AWS, Azure){% endblock %} {% block content %}
+<script src="https://cdn.tailwindcss.com"></script>
+
+<div class="max-w-4xl mx-auto p-6 bg-white rounded-lg shadow-lg mt-10">
+  <h1 class="text-3xl font-extrabold text-center mb-6 text-green-700">
+    Булут кызматтарынын терең колдонулушу (AWS, Azure)
+  </h1>
+
+  <p class="mb-4 text-gray-700">
+    Бул бөлүмдө AWS жана Microsoft Azure сыяктуу ири булут платформаларын терең
+    изилдеп, алардын мүмкүнчүлүктөрүн жана кызматтарын практикалык колдонууга
+    үйрөнөсүз.
+  </p>
+
+  <h2 class="text-2xl font-semibold mt-6 mb-3 text-green-600">Тема:</h2>
+  <ul class="list-disc list-inside space-y-2 text-gray-700">
+    <li>AWS жана Azure платформаларынын салыштыруу анализи</li>
+    <li>Булуттагы эсептөө ресурстары (виртуалдык машиналар, контейнерлер)</li>
+    <li>Маалымат сактоо жана базаларды башкаруу булутта</li>
+    <li>Коопсуздук жана уруксаттар булут чөйрөсүндө</li>
+    <li>Булут кызматтарын автоматташтыруу жана скрипт жазуу</li>
+  </ul>
+
+  <h2 class="text-2xl font-semibold mt-6 mb-3 text-green-600">
+    Практикалык тапшырмалар:
+  </h2>
+  <ol class="list-decimal list-inside space-y-2 text-gray-700">
+    <li>AWS EC2 жана Azure Virtual Machines иштетүү</li>
+    <li>Маалыматтарды булутта сактоо жана жеткирүү</li>
+    <li>Булуттагы жөнөкөй автоматташтыруу скрипттерин түзүү</li>
+  </ol>
+
+  <div class="mt-8 text-center">
+    <a
+      href="{{ url_for('advanced_home') }}"
+      class="inline-block px-6 py-3 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 font-semibold"
+    >
+      🔙 Кайтуу Жогорку деңгээлге
+    </a>
+  </div>
+</div>
+{% endblock %}

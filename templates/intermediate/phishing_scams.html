@@ -1,0 +1,79 @@
+{% extends "base.html" %} {% block title %}Принтерди Колдонуу жана Багыттар{%
+endblock %} {% block content %}
+
+<div class="first">
+  <link
+    rel="stylesheet"
+    href="{{ url_for('static', filename='basics/style.css') }}"
+  />
+
+  <h1>🖨️ Принтерди Колдонуу</h1>
+
+  <p>
+    Принтер — бул компьютерден документтерди, сүрөттөрдү жана башка
+    маалыматтарды кагазга чыгаруучу түзүлүш. Принтерлер USB, Wi-Fi же Bluetooth
+    аркылуу туташтырылышы мүмкүн.
+  </p>
+
+  <p>
+    Принтерди туура туташтыруу жана колдонуу документтерди натыйжалуу басып
+    чыгарууга шарт түзөт.
+  </p>
+
+  <h2>📌 Кеңештер:</h2>
+  <ul>
+    <li>
+      Принтерди туура орнотуу үчүн драйверлерди компьютериңизге орнотуңуз.
+    </li>
+    <li>
+      Басып чыгаруу алдында принтер кагазы жана сыясы бар экенин текшериңиз.
+    </li>
+    <li>Ката пайда болсо, принтердин дисплейиндеги билдирүүлөрдү окуңуз.</li>
+    <li>Принтер туташкан портту жана туташуу түрүн (USB/Wi-Fi) текшериңиз.</li>
+  </ul>
+  <h2>🎥 Видеосабак</h2>
+  <div class="video-container">
+    <iframe
+      width="560"
+      height="315"
+      src="https://www.youtube.com/embed/PZEOnxJXbTs?si=wjo11UVx-K1HwrmD"
+      title="YouTube video player"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen
+    ></iframe>
+  </div>
+  <h2>🧠 Тест (Quiz)</h2>
+  <form>
+    <p>1. Принтер эмне үчүн колдонулат?</p>
+    <input type="radio" name="q1" />Сүрөттөрдү жана документтерди кагазга
+    чыгаруу үчүн<br />
+    <input type="radio" name="q1" />Сүрөт тартуу үчүн<br />
+    <input type="radio" name="q1" />Интернетке кошулуу үчүн<br />
+
+    <p>2. Принтерге кандай байланыш аркылуу туташууга болот?</p>
+    <input type="radio" name="q2" />USB, Wi-Fi, Bluetooth аркылуу<br />
+    <input type="radio" name="q2" />Тил аркылуу<br />
+    <input type="radio" name="q2" />Түз эле электр тогуна кошулат<br />
+
+    <p>3. Басып чыгаруу алдында эмне текшерүү керек?</p>
+    <input type="radio" name="q3" />Кагаз жана сыянын бар экенин<br />
+    <input type="radio" name="q3" />Компьютердин тилин<br />
+    <input type="radio" name="q3" />Программа кодун<br />
+
+    <p>4. Эгер принтер иштебей калса эмне кылуу керек?</p>
+    <input type="radio" name="q4" />Принтерди өчүрүп күйгүзүү жана туташуу түрүн
+    текшерүү<br />
+    <input type="radio" name="q4" />Принтерди ыргытуу<br />
+    <input type="radio" name="q4" />Башка кагаздарды жеп салуу<br />
+
+    <br />
+    <button type="submit">Жөнөтүү</button>
+  </form>
+
+  <br />
+  <a href="{{ url_for('basic') }}">🔙 Темаларга кайтуу</a>
+</div>
+
+{% endblock %}

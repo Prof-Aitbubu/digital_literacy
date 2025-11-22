@@ -1,0 +1,108 @@
+{% extends "base.html" %} {% block title %}Негизги Санариптик Сабаттуулук{%
+endblock %} {% block content %}
+<script src="https://cdn.tailwindcss.com"></script>
+
+<div class="max-w-6xl mx-auto p-6 bg-white rounded-lg shadow-lg mt-10">
+  <h1 class="text-4xl font-extrabold text-center mb-10 text-indigo-700">
+    Санариптик Сабаттуулук - Башталгыч деңгээл (Basics)
+  </h1>
+
+  <!-- Тест -->
+  <h2 class="text-2xl font-bold text-indigo-600 mb-4">
+    📚 Билимиңизди Текшерүү
+  </h2>
+  <ul class="mb-10">
+    <li>
+      <a
+        href="{{ url_for('quiz') }}"
+        class="block p-4 bg-indigo-400 rounded hover:bg-indigo-300 text-white font-semibold max-w-md mx-auto text-center"
+      >
+        Билиминизди текшерип тесттен отунуз
+      </a>
+    </li>
+  </ul>
+
+  <!-- Компьютер жана негизги көндүмдөр -->
+  <h2 class="text-2xl font-bold text-indigo-600 mb-4">
+    💻 Компьютер жана Негизги Көндүмдөр
+  </h2>
+  <ul class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-10">
+    {% set lessons = [ {'endpoint': 'power_on_off', 'text': '1) Компьютерди
+    туура күйгүзүү жана өчүрүү, батареяны туура кубаттоо'}, {'endpoint':
+    'mouse_keyboard', 'text': '2) Чычкан жана клавиатураны колдонуу'},
+    {'endpoint': 'desktop_navigation', 'text': '3) Жумушчу стол жана менюлар
+    менен таанышуу'}, {'endpoint': 'applications', 'text': '4) Тиркемелерди ачуу
+    жана жабуу'}, {'endpoint': 'files', 'text': '5) Файлдарды түзүү, атын
+    өзгөртүү жана сактоо'}, {'endpoint': 'office_tools', 'text': '6) MS Office
+    программаларын колдонуу'}, {'endpoint': 'multimedia_tools', 'text': '7)
+    Скриншот, экран жаздыруу, видео монтаж'}, {'endpoint': 'usb_devices',
+    'text': '8) Флешка жана сырткы түзмөктөрдү колдонуу'}, {'endpoint':
+    'printer_usage', 'text': '9) Принтерди туташтыруу жана колдонуу'} ] %} {%
+    for lesson in lessons %}
+    <li>
+      <a
+        href="{{ url_for(lesson.endpoint) }}"
+        class="block p-4 bg-blue-400 rounded hover:bg-blue-300 text-white font-semibold"
+      >
+        {{ lesson.text }}
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+
+  <!-- Интернет жана онлайн колдонуу -->
+  <h2 class="text-2xl font-bold text-indigo-600 mb-4">
+    🌐 Интернет жана Онлайн Колдонуу
+  </h2>
+  <ul class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-10">
+    {% set internet_lessons = [ {'endpoint': 'internet_basics', 'text': '10)
+    Интернетке туташуу жана браузерди колдонуу'}, {'endpoint': 'google_skills',
+    'text': '11) Google издөө системасын натыйжалуу колдонуу'}, {'endpoint':
+    'internet_safety', 'text': '12) Интернетти коопсуз колдонуу'}, {'endpoint':
+    'email_usage', 'text': '13) Электрондук почтаны ачуу жана колдонуу'},
+    {'endpoint': 'social_media', 'text': '14) Социалдык тармактар менен иштөө'},
+    {'endpoint': 'online_communication', 'text': '15) Онлайн байланыш жана
+    этикет (Zoom, WhatsApp, жана башка)'} ] %} {% for lesson in internet_lessons
+    %}
+    <li>
+      <a
+        href="{{ url_for(lesson.endpoint) }}"
+        class="block p-4 bg-green-400 rounded hover:bg-green-300 text-white font-semibold"
+      >
+        {{ lesson.text }}
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+
+  <!-- Купуялуулук жана техникалык көндүмдөр -->
+  <h2 class="text-2xl font-bold text-indigo-600 mb-4">
+    🛡️ Купуялуулук жана Техникалык Көндүмдөр
+  </h2>
+  <ul class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-10">
+    {% set security_lessons = [ {'endpoint': 'data_privacy', 'text': '16)
+    Купуялуулук жана жеке маалыматтарды коргоо'}, {'endpoint':
+    'software_installation', 'text': '17) Программаларды орнотуу жана
+    жаңыртуу'}, {'endpoint': 'basic_troubleshooting', 'text': '18) Негизги
+    техникалык көйгөйлөрдү чечүү'} ] %} {% for lesson in security_lessons %}
+    <li>
+      <a
+        href="{{ url_for(lesson.endpoint) }}"
+        class="block p-4 bg-red-400 rounded hover:bg-red-300 text-white font-semibold"
+      >
+        {{ lesson.text }}
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+
+  <div class="mt-10 text-center">
+    <a
+      href="{{ url_for('home') }}"
+      class="inline-block px-6 py-3 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 font-semibold"
+    >
+      🏠 Башкы бетке кайтуу
+    </a>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,52 @@
+{% extends "base.html" %} {% block title %}Катталуу{% endblock %} {% block
+content %}
+
+<div class="flex justify-center items-center min-h-screen">
+  <div class="w-full max-w-md p-8 bg-white shadow-lg rounded-xl">
+    <h2 class="text-2xl font-bold mb-6 text-center text-gray-800">Катталуу</h2>
+
+    <form method="POST" class="space-y-6">
+      {{ form.hidden_tag() }}
+
+      <div>
+        <label class="block text-sm font-medium text-gray-700">
+          {{ form.username.label }}
+        </label>
+        {{ form.username(class="mt-1 block w-full px-3 py-2 border
+        border-gray-300 rounded-md shadow-sm focus:outline-none
+        focus:ring-indigo-500 focus:border-indigo-500") }} {% for error in
+        form.username.errors %}
+        <p class="text-red-600 text-sm mt-1">{{ error }}</p>
+        {% endfor %}
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium text-gray-700">
+          {{ form.password.label }}
+        </label>
+        {{ form.password(class="mt-1 block w-full px-3 py-2 border
+        border-gray-300 rounded-md shadow-sm focus:outline-none
+        focus:ring-indigo-500 focus:border-indigo-500") }} {% for error in
+        form.password.errors %}
+        <p class="text-red-600 text-sm mt-1">{{ error }}</p>
+        {% endfor %}
+      </div>
+
+      <div>
+        {{ form.submit(class="w-full bg-indigo-600 text-white py-2 px-4
+        rounded-md hover:bg-indigo-700 transition duration-300") }}
+      </div>
+    </form>
+
+    <p class="mt-4 text-center text-sm text-gray-600">
+      Аккаунтуңуз барбы?
+      <a
+        href="{{ url_for('login') }}"
+        class="text-indigo-400 hover:text-indigo-800 font-medium"
+        >Кирүү</a
+      >.
+    </p>
+  </div>
+</div>
+
+{% endblock %}
